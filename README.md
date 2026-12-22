@@ -4,8 +4,6 @@ An interactive 3D website for **Terminal**, a small horror escape game set on th
 
 **Live site:** https://arshiyaa8.github.io/terminal-game/
 
-![Terminal station with a green train](preview.jpg)
-
 ## Pages
 
 | Page | Address | What happens | 3D background |
